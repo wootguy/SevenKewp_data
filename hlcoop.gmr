@@ -51,6 +51,7 @@ models/islave.mdl					models/hlcoop_v2/islave_v2.mdl
 models/islavef.mdl					models/hlcoop_v2/islave_v2.mdl
 models/kingpin.mdl					models/hlcoop_v2/kingpin.mdl
 models/massn.mdl					models/hlcoop_v2/massn.mdl
+models/massnf.mdl					models/hlcoop_v2/massn.mdl
 models/mechgibs.mdl					models/hlcoop_v2/mechgibs.mdl
 models/metalplategibs.mdl			models/hlcoop_v2/metalplategibs.mdl
 models/metalplategibs_green.mdl		models/hlcoop_v2/metalplategibs_green.mdl
