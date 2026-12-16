@@ -1,4 +1,4 @@
-18
+24
 weapon			2560 hlcoop/weapon_m16	0	0	510	135
 weapon_s		2560 hlcoop/weapon_m16	0	135	510	135
 ammo			2560 hlcoop/weapon_m249	340	270	72	72
@@ -17,3 +17,9 @@ ammo			640 hlcoop/weapon_m249	460	270	24	24
 ammo2			640 640hud7	48	72	24	24
 crosshair		640 crosshairs	0	48	24	24
 autoaim			640 crosshairs	48	72	24	24
+weapon			320 hlcoop/weapon_m16	388	462	80	20
+weapon_s			320 hlcoop/weapon_m16	388	482	80	20
+ammo		 320 hlcoop/weapon_m249	460	270	24	24
+ammo2		 320 640hud7	48	72	24	24
+crosshair	 320 crosshairs	0	48	24	24
+autoaim		 320 crosshairs	48	72	24	24
